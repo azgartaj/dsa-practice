@@ -1,3 +1,4 @@
+package Arrays;
 public class KadaneAlgorithm {
     public static void main(String[] args) {
         int[] arr = new int[] {2, 3, -8, 7, -1, 2, 3};

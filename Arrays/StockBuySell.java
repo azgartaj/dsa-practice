@@ -1,3 +1,4 @@
+package Arrays;
 public class StockBuySell {
     public static void main(String[] args) {
         int[] arr = new int[] {10, 20, 20, 25};

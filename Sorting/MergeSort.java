@@ -1,3 +1,4 @@
+package Sorting;
 public class MergeSort {
     public static void main(String[] args) {
         int[] arr = new int[]{9,5,4,2,1,6,3,7,8};

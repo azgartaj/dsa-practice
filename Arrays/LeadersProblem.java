@@ -1,3 +1,4 @@
+package Arrays;
 import java.util.ArrayList;
 import java.util.Collections;
 
@@ -5,7 +6,9 @@ public class LeadersProblem {
     public static void main(String[] args) {
         int[] arr = new int[] { 16, 17, 4, 3, 5, 2 };
         var leaders = getLeaders(arr);
-
+        for (Integer integer : leaders) {
+            System.out.println(integer + " ");
+        }
     }
 
     static ArrayList<Integer> getLeaders(int[] arr){
